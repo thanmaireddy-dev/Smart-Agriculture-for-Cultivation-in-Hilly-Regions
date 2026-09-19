@@ -119,8 +119,8 @@ Phase 1 is currently under active development. To reproduce the initial data exp
 
 1. **Clone the repository and install dependencies:**
    ```bash
-   git clone <repo-url>
-   cd "Major Project"
+   git clone https://github.com/thanmaireddy-dev/Smart-Agriculture-for-Cultivation-in-Hilly-Regions.git
+   cd Smart-Agriculture-for-Cultivation-in-Hilly-Regions
    pip install -r requirements.txt
    ```
 
